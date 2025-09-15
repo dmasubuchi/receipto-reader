@@ -1,0 +1,5 @@
+{
+  "raw": "```json\n{\n  \"date\": \"2025-05-10\",\n  \"merchant_name\": \"南馬込5丁目店\",\n  \"total_amount\": 631,\n  \"tax_amount\": 46,\n  \"tax_rate\": 0.08,\n  \"confidence\": 0.95\n}\n```",
+  "latency_sec": 1.3002853393554688,
+  "attempt": 2
+}

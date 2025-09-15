@@ -1,0 +1,12 @@
+{
+  "date": "2025-08-05",
+  "merchant_name": "atre",
+  "total_amount": null,
+  "tax_amount": null,
+  "税抜き": null,
+  "税込": 14300,
+  "税率": null,
+  "合計": 14300,
+  "currency": "JPY",
+  "confidence": 0.7
+}

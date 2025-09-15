@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Receipto Reader Web (Local)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+      :root { --bg: #0f172a; --fg: #e2e8f0; --muted: #94a3b8; --accent: #22d3ee; }
+      body { margin: 0; font-family: Inter, ui-sans-serif, system-ui, -apple-system; background: var(--bg); color: var(--fg); }
+      .wrap { max-width: 980px; margin: 40px auto; padding: 0 16px; }
+      .bar { display:flex; align-items:center; justify-content:space-between; gap: 12px; }
+      .drop { margin-top: 16px; border:2px dashed #334155; border-radius:12px; padding: 36px; text-align:center; }
+      .drop.drag { border-color: var(--accent); background: rgba(34,211,238,0.06); }
+      .btn { background:#1f2937; color:var(--fg); border:1px solid #334155; padding:10px 14px; border-radius:8px; cursor:pointer; }
+      .btn:hover { border-color: var(--accent); }
+      .rows { margin-top: 16px; font-size: 14px; color: var(--muted); }
+      select, input[type="file"] { background:#0b1220; color:var(--fg); border:1px solid #334155; padding:8px; border-radius:8px; }
+      code { background:#0b1220; padding:2px 6px; border-radius:6px; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="bar">
+        <h1 style="margin:0;font-size:20px">Receipto Reader — Local</h1>
+        <div>
+          <label for="engine">Engine</label>
+          <select id="engine">
+            <option value="tesseract">tesseract</option>
+            <option value="qwen2-vl">qwen2-vl</option>
+            <option value="hybrid" selected>hybrid</option>
+          </select>
+          <label style="margin-left:12px"><input type="checkbox" id="enhanced"> Enhanced preprocess</label>
+          <label style="margin-left:12px"><input type="checkbox" id="filterReviewOnly"> needs_review only</label>
+          <button id="exportCsv" class="btn">Export CSV</button>
+          <button id="exportNdjson" class="btn">Export NDJSON</button>
+          <button id="exportReview" class="btn">Export Review</button>
+          <button id="toggleDebug" class="btn">Debug</button>
+        </div>
+      </div>
+      <div class="bar" style="margin-top:8px">
+        <div>
+          <label>Runs</label>
+          <select id="runSelect" style="min-width:360px"></select>
+          <button id="refreshRuns" class="btn">Refresh</button>
+          <button id="deleteRun" class="btn">Delete Run</button>
+        </div>
+      </div>
+      <div id="drop" class="drop">
+        <p>ここに画像/PDF/HEICをドラッグ＆ドロップ、または <label class="btn" for="file">ファイル選択</label></p>
+        <input id="file" type="file" multiple accept=".jpg,.jpeg,.png,.heic,.pdf" style="display:none">
+        <p class="rows">ローカルのみで処理。VITE_ENGINE/ローカルAPI設定は <code>.env.local</code> を参照。</p>
+      </div>
+      <div id="log" class="rows"></div>
+      <div id="banner" class="rows" style="display:none;background:#fee2e2;color:#991b1b;padding:8px;border-radius:6px"></div>
+      <div class="rows" id="progressRow" style="display:none">
+        <progress id="progress" max="100" value="0" style="width:100%"></progress>
+        <div><span id="progressText"></span></div>
+      </div>
+      <div class="rows" id="fileList" style="margin-top:8px"></div>
+      <table id="table" class="rows" style="width:100%; display:none">
+        <thead><tr><th>date</th><th>merchant</th><th>合計</th><th>税込</th><th>税抜き</th><th>税率</th><th>conf</th><th>review</th><th>src</th><th></th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div id="debugPanel" style="display:none;position:fixed;right:16px;bottom:16px;z-index:40;width:420px;background:#0b1220;border:1px solid #334155;border-radius:8px;box-shadow:0 10px 20px rgba(0,0,0,0.4);">
+      <div style="display:flex;justify-content:space-between;align-items:center;padding:8px 12px;border-bottom:1px solid #334155">
+        <strong>Debug</strong>
+        <div>
+          <button id="btnHealthVLM" class="btn">Check VLM</button>
+          <button id="btnAssets" class="btn">Check Assets</button>
+        </div>
+      </div>
+      <div id="debugBody" style="max-height:260px;overflow:auto;padding:8px 12px;font-family:ui-monospace, SFMono-Regular, Menlo, monospace; font-size:12px; white-space:pre-wrap"></div>
+    </div>
+    <div id="modal" style="position:fixed;inset:0;background:rgba(0,0,0,0.6);display:none;z-index:50;align-items:center;justify-content:center">
+      <div style="background:#0b1220;border:1px solid #334155;border-radius:8px;max-width:860px;width:90%;max-height:80%;overflow:auto;padding:16px">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+          <strong>Intermediates</strong>
+          <button id="modalClose" class="btn">Close</button>
+        </div>
+        <div id="modalBody" style="font-family:ui-monospace, SFMono-Regular, Menlo, monospace; font-size:12px; white-space:pre-wrap"></div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+  </html>

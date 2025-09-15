@@ -1,0 +1,12 @@
+{
+  "date": "2025-04-16",
+  "merchant_name": "FamilyMart",
+  "total_amount": null,
+  "tax_amount": null,
+  "税抜き": null,
+  "税込": 490,
+  "税率": null,
+  "合計": 490,
+  "currency": "JPY",
+  "confidence": 0.7
+}

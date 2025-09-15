@@ -1,0 +1,5 @@
+{
+  "raw": "{\n  \"date\": \"2025-05-10\",\n  \"merchant_name\": \"まいばすけっと 南馬込5丁目店\",\n  \"total_amount\": 631,\n  \"tax_amount\": 46,\n  \"invoice_registration_number\": \"T1040001064592\",\n  \"currency\": \"JPY\",\n  \"confidence\": 0.9\n}",
+  "latency_sec": 2.2585692405700684,
+  "attempt": 1
+}

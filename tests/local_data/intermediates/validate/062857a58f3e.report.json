@@ -1,0 +1,18 @@
+{
+  "ok": false,
+  "reasons": [
+    "missing:date",
+    "missing:total_amount",
+    "missing:merchant_name",
+    "low_confidence:date",
+    "low_confidence:merchant_name",
+    "low_confidence:total_amount"
+  ],
+  "confidence_fields": {
+    "date": 0.0,
+    "merchant_name": 0.0,
+    "total_amount": 0.0,
+    "tax_amount": 0.0
+  },
+  "confidence_overall": 0.0
+}

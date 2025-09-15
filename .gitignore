@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.DS_Store
+.env.local
+.vercel/
+*.log
+
+# AI Assistant Settings
+.claude/
+.gemini/

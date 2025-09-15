@@ -1,0 +1,19 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ReceiptExtraction",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["date", "merchant_name", "total_amount", "tax_amount", "currency", "confidence"],
+  "properties": {
+    "date": { "type": ["string", "null"], "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "merchant_name": { "type": ["string", "null"] },
+    "total_amount": { "type": ["number", "null"] },
+    "tax_amount": { "type": ["number", "null"] },
+    "税抜き": { "type": ["number", "null"] },
+    "税込": { "type": ["number", "null"] },
+    "税率": { "type": ["number", "null"] },
+    "合計": { "type": ["number", "null"] },
+    "currency": { "type": "string" },
+    "confidence": { "type": "number", "minimum": 0, "maximum": 1 }
+  }
+}

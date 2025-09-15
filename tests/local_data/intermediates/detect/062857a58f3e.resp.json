@@ -1,0 +1,4 @@
+{
+  "raw": "```json\n{\n  \"language\": \"jp\",\n  \"region_hint\": \"JP\",\n  \"tax_mode\": \"exclusive\",\n  \"layout_hint\": \"vertical\",\n  \"confidence\": 0.95\n}\n```",
+  "latency_sec": 0.9823927879333496
+}

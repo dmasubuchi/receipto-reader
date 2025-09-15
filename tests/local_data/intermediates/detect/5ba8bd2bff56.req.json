@@ -1,0 +1,4 @@
+{
+  "prompt": "出力は厳格なJSONのみ。本文やコードフェンスは禁止。\nスキーマ:\n{\"language\":[\"jp\"|\"en\"|...],\"region_hint\":\"JP|US|...\",\"tax_mode\":\"inclusive|exclusive|unknown\",\"layout_hint\":\"string\",\"confidence\":0..1}\n方針:\n- language: 対応言語の短縮タグ\n- region_hint: 市場/国コードの推定 (JP/US/EU等)\n- tax_mode: 税が内税か外税か不明か\n- layout_hint: レイアウトの簡潔な説明\n- 不確実はunknown/低confidence\n\n",
+  "model": "qwen2.5-vl:7b"
+}

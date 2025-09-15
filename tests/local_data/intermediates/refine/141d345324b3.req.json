@@ -1,0 +1,11 @@
+{
+  "prompt": "出力は厳格なJSONのみ。本文やコードフェンスは禁止。説明不要。\n目的: 与えられたtargets（不足/低信頼）についてのみ改善値を返す。他のキーは出力しない。\n\nレスポンス（部分オブジェクト）: 任意のサブセット\n{\"date\"?,\"merchant_name\"?,\"税抜き\"?,\"税込\"?,\"税率\"?,\"合計\"?,\"currency\"?,\"confidence\"?}\n\n規則:\n- 不確実なら null またはキー省略（推測禁止）。\n- 合計: 支払総額（通常は税込）。\n- 税抜き/税込/税率: 表示が明確な場合のみ。税率は0..1（例 0.10）。\n- 日付: YYYY-MM-DD、和暦→西暦。\n- 数値正規化: 3桁区切り/通貨記号の除去、半角化。\n\n",
+  "targets": [
+    "date",
+    "merchant_name",
+    "total_amount",
+    "tax_amount",
+    "invoice_registration_number"
+  ],
+  "attempt": 2
+}

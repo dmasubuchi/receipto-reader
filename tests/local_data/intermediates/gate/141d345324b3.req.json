@@ -1,0 +1,4 @@
+{
+  "prompt": "出力は厳格なJSONのみ。本文やコードフェンスは禁止。\nスキーマ: {\"class\":\"receipt|invoice|card_slip|other\",\"reason\":\"string\",\"confidence\":0..1}\n基準:\n- retailレシート: class=\"receipt\"\n- 請求書・納品書等: class=\"invoice\"\n- クレジットカード売上票: class=\"card_slip\"\n- それ以外: class=\"other\"\n- 不確実ならconfidenceを下げる。推測で埋めない。\n\n",
+  "model": "qwen2.5-vl:7b"
+}

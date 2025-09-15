@@ -1,0 +1,5 @@
+{
+  "raw": "```json\n{\n  \"date\": \"2025-08-05\",\n  \"merchant_name\": \"atre\",\n  \"税抜き\": null,\n  \"税込\": 14300,\n  \"税率\": null,\n  \"合計\": 14300,\n  \"currency\": \"JPY\",\n  \"confidence\": 0.7\n}\n```",
+  "latency_sec": 1.9618449211120605,
+  "attempt": 1
+}

@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "reasons": [],
+  "confidence_fields": {
+    "date": 0.8,
+    "merchant_name": 0.8,
+    "total_amount": 0.8,
+    "tax_amount": 0.0
+  },
+  "confidence_overall": 0.8
+}

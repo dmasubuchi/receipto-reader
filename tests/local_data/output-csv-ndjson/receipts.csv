@@ -1,0 +1,8 @@
+id,date,merchant_name,total_amount,tax_amount,currency,confidence,source_path,notes
+e2f0342aede04d72aef5c883ff21320a,2025-08-05,atre,14300.0,132.0,JPY,0.95,/Users/matthew/Documents/GitHub/vs-code-active/receipto-reader/tests/local_data/input-imagefile/IMG_0693 3.JPG,
+2c7925c6d78c486ea6106da5ec3d7ff8,2025-04-16,FamilyMart,490.0,44.0,JPY,0.95,/Users/matthew/Documents/GitHub/vs-code-active/receipto-reader/tests/local_data/input-imagefile/IMG_0694 3.JPG,
+0b88e3cb85c6421b9de5200736e5ab89,2025-08-11,ぱぱす,12157.0,1085.0,JPY,0.95,/Users/matthew/Documents/GitHub/vs-code-active/receipto-reader/tests/local_data/input-imagefile/IMG_0695 3.JPG,
+e54456dfdf08477db7e6874bd9a4e361,2025-05-10,まいばすけっと 南馬込5丁目店,631.0,46.0,JPY,0.95,/Users/matthew/Documents/GitHub/vs-code-active/receipto-reader/tests/local_data/input-imagefile/IMG_0696 3.JPG,
+ca923645c5b94f9da328cae29e6a4fa1,2025-05-22,ホテル店,10489.0,840.0,JPY,0.95,/Users/matthew/Documents/GitHub/vs-code-active/receipto-reader/tests/local_data/input-imagefile/IMG_0697 3.JPG,
+9155b29a3a2847d5b02fb582081d37be,2025-05-20,BAR SQUARE DAIKANYAMA,3000.0,272.0,JPY,0.95,/Users/matthew/Documents/GitHub/vs-code-active/receipto-reader/tests/local_data/input-imagefile/IMG_0698 3.JPG,
+9cfdb80031ac4b9c9e01e0c29b669c1e,2025-05-20,BAR SQUARE DAIKANYANYAMA,3000.0,272.0,JPY,0.95,/Users/matthew/Documents/GitHub/vs-code-active/receipto-reader/tests/local_data/input-imagefile/IMG_0699 3.JPG,

@@ -1,0 +1,12 @@
+{
+  "date": "2025-05-20",
+  "merchant_name": "BAR SQUARE DAIKANYAMA",
+  "total_amount": null,
+  "tax_amount": 0.0,
+  "税抜き": 3000,
+  "税込": 3000,
+  "税率": 0.1,
+  "合計": 3000,
+  "currency": "JPY",
+  "confidence": 0.8
+}

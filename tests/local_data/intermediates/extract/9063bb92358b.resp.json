@@ -1,0 +1,5 @@
+{
+  "raw": "```json\n{\n  \"date\": \"2025-04-16\",\n  \"merchant_name\": \"FamilyMart\",\n  \"税抜き\": null,\n  \"税込\": 490,\n  \"税率\": null,\n  \"合計\": 490,\n  \"currency\": \"JPY\",\n  \"confidence\": 0.7\n}\n```",
+  "latency_sec": 1.9290807247161865,
+  "attempt": 1
+}

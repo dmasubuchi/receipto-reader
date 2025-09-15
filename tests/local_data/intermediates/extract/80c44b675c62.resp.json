@@ -1,0 +1,5 @@
+{
+  "raw": "```json\n{\n  \"date\": \"2025-05-20\",\n  \"merchant_name\": \"BAR SQUARE DAIKANYAMA\",\n  \"税抜き\": 3000,\n  \"税込\": 3000,\n  \"税率\": 0.10,\n  \"合計\": 3000,\n  \"currency\": \"JPY\",\n  \"confidence\": 0.8\n}\n```",
+  "latency_sec": 2.127764940261841,
+  "attempt": 1
+}

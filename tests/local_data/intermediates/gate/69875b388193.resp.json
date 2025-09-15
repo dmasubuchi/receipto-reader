@@ -1,0 +1,4 @@
+{
+  "raw": "```json\n{\n  \"class\": \"receipt\",\n  \"reason\": \"This document appears to be a receipt based on its layout and content, which includes details such as a date, time, and transaction amount.\",\n  \"confidence\": 0.9\n}\n```",
+  "latency_sec": 14.421759128570557
+}

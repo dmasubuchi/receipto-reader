@@ -1,0 +1,21 @@
+stages:
+  preprocess: { enabled: true, max_width: 1800 }
+  gate:       { model: "qwen2.5-vl:7b", threshold: 0.60, retry: 0 }
+  detect:     { model: "qwen2.5-vl:7b", threshold: 0.60, retry: 0 }
+  extract:    { model: "qwen2.5-vl:7b", threshold: 0.50, retry: 2 }
+  refine:
+    enabled: true
+    target_fields: ["date","merchant_name","total_amount","tax_amount","invoice_registration_number"]
+    model: "qwen2.5-vl:7b"
+    max_attempts: 2
+validation:
+  review_threshold_overall: 0.70
+  review_threshold_fields: 0.60
+  rules:
+    currency_default: "JPY"
+    era_to_gregorian: true
+    max_future_days: 7
+output:
+  write_intermediates: true
+  write_review_queue: true
+  csv_columns: ["id","date","merchant_name","税抜き","税込","税率","合計","currency","confidence_overall","needs_review","review_reasons","source_path"]
